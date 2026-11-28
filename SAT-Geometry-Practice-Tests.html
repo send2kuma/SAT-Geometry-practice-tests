@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAT Geometry &amp; Trigonometry Practice Tests</title>
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --ink: #1c2330;
+    --muted: #5a6475;
+    --line: #d9dde5;
+    --accent: #1f4e8c;
+    --accent-soft: #e6eef8;
+    --grid: rgba(31, 78, 140, 0.09);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161d;
+      --surface: #1a2029;
+      --ink: #e8ebf0;
+      --muted: #9aa5b6;
+      --line: #2c3544;
+      --accent: #8db8ee;
+      --accent-soft: #1d2a3b;
+      --grid: rgba(141, 184, 238, 0.08);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  header {
+    background-color: var(--accent-soft);
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    border-bottom: 1px solid var(--line);
+    padding: 56px 20px 40px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1, h2, h3, nav, .tag {
+    font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 2.7rem);
+    line-height: 1.15;
+    margin: 0 0 14px;
+    letter-spacing: -0.01em;
+  }
+  header p { margin: 0 0 12px; color: var(--muted); }
+  header p strong { color: var(--ink); }
+  nav { margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap; }
+  nav a {
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    background: var(--surface);
+    padding: 7px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  nav a:hover, nav a:focus-visible { background: var(--accent); color: var(--surface); outline: none; }
+  main { padding: 12px 20px 64px; }
+  section { margin-top: 48px; }
+  h2 {
+    font-size: 1.6rem;
+    margin: 0 0 8px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+  }
+  h3 { font-size: 1.15rem; margin: 28px 0 8px; }
+  .question {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin: 18px 0;
+    break-inside: avoid;
+  }
+  .question .num { font-weight: 700; margin-right: 6px; }
+  .tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 1px 7px;
+    margin-left: 6px;
+    vertical-align: 2px;
+  }
+  .question ol { list-style-type: upper-alpha; margin: 10px 0 0; padding-left: 1.6em; }
+  .question ol li { padding-left: 4px; }
+  .question ol li::marker { font-family: "Segoe UI", system-ui, sans-serif; font-weight: 600; color: var(--accent); }
+  details {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    margin-top: 14px;
+    padding: 4px 20px;
+  }
+  summary {
+    cursor: pointer;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-weight: 600;
+    padding: 12px 0;
+    color: var(--accent);
+  }
+  summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  details ol { padding-left: 1.6em; }
+  details li { margin: 8px 0; }
+  .scoring { background: var(--accent-soft); border-radius: 6px; padding: 16px 20px; }
+  footer { border-top: 1px solid var(--line); padding: 20px; text-align: center; color: var(--muted); font-size: 0.9rem; }
+  @media print {
+    header { background-image: none; padding: 20px 0; }
+    nav { display: none; }
+    body { font-size: 12pt; background: #fff; color: #000; }
+    details { border: none; padding: 0; }
+    summary { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>SAT Geometry &amp; Trigonometry Practice Tests</h1>
+    <p>Two 10-question tests in the style of the Digital SAT Math section’s Geometry and Trigonometry domain. Each test mixes multiple-choice and student-produced response (grid-in) questions.</p>
+    <p><strong>How to use:</strong> Allow about 20 minutes per test (roughly 2 minutes per question). A calculator is allowed on the Digital SAT, and the SAT reference sheet gives you area, volume, and right-triangle formulas. Enter grid-in answers as a number or fraction. Open the answer key only after you finish.</p>
+    <nav>
+      <a href="#test1">Test 1</a>
+      <a href="#test2">Test 2</a>
+      <a href="#answers">Answer key</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+<section id="test1">
+  <h2>Test 1</h2>
+
+  <div class="question"><span class="num">1.</span>A rectangle has a length of 12 and a width of 5. What is the length of its diagonal? <span class="tag">Grid-in</span></div>
+
+  <div class="question"><span class="num">2.</span>A circle has a radius of 6. What is the area of a sector of this circle with a central angle of 120°?
+    <ol><li>6π</li><li>12π</li><li>18π</li><li>24π</li></ol></div>
+
+  <div class="question"><span class="num">3.</span>In triangle ABC, the measure of angle A is 50° and the measure of angle B is 65°. What is the measure of the exterior angle at vertex C?
+    <ol><li>65°</li><li>105°</li><li>115°</li><li>130°</li></ol></div>
+
+  <div class="question"><span class="num">4.</span>A triangle has side lengths 3, 4, and 5. A larger triangle similar to it has a perimeter of 36. What is the length of the longest side of the larger triangle? <span class="tag">Grid-in</span></div>
+
+  <div class="question"><span class="num">5.</span>In right triangle ABC, angle C is the right angle, AB = 20, and sin A = 3/5. What is the length of BC?
+    <ol><li>8</li><li>12</li><li>15</li><li>16</li></ol></div>
+
+  <div class="question"><span class="num">6.</span>A circle in the xy-plane has the equation x² + y² − 6x + 8y = 0. What is the radius of the circle?
+    <ol><li>3</li><li>5</li><li>10</li><li>25</li></ol></div>
+
+  <div class="question"><span class="num">7.</span>A right circular cylinder has a radius of 3 and a height of 8. What is its volume?
+    <ol><li>24π</li><li>48π</li><li>72π</li><li>144π</li></ol></div>
+
+  <div class="question"><span class="num">8.</span>An angle measures 5π/6 radians. What is the measure of the angle in degrees? <span class="tag">Grid-in</span></div>
+
+  <div class="question"><span class="num">9.</span>Points A and B have coordinates (−2, 3) and (4, 11). The midpoint of segment AB has coordinates (m, n). What is the value of m + n? <span class="tag">Grid-in</span></div>
+
+  <div class="question"><span class="num">10.</span>A cube has a total surface area of 150 square units. What is the volume of the cube, in cubic units?
+    <ol><li>25</li><li>125</li><li>150</li><li>625</li></ol></div>
+</section>
+
+<section id="test2">
+  <h2>Test 2</h2>
+
+  <div class="question"><span class="num">1.</span>An isosceles triangle has a vertex angle of 40°. What is the measure of each base angle?
+    <ol><li>40°</li><li>70°</li><li>80°</li><li>140°</li></ol></div>
+
+  <div class="question"><span class="num">2.</span>Two parallel lines are cut by a transversal. Two same-side interior angles measure (3x + 10)° and (5x − 30)°. What is the value of x? <span class="tag">Grid-in</span></div>
+
+  <div class="question"><span class="num">3.</span>A right triangle has legs of length 7 and 24. What is the length of its hypotenuse?
+    <ol><li>17</li><li>24</li><li>25</li><li>31</li></ol></div>
+
+  <div class="question"><span class="num">4.</span>A central angle of 72° in a circle intercepts an arc of length 4π. What is the radius of the circle? <span class="tag">Grid-in</span></div>
+
+  <div class="question"><span class="num">5.</span>In a right triangle, the side opposite angle θ has length 5 and the side adjacent to θ has length 12. What is cos θ?
+    <ol><li>5/13</li><li>5/12</li><li>12/13</li><li>13/12</li></ol></div>
+
+  <div class="question"><span class="num">6.</span>A circle in the xy-plane has center (2, −1) and passes through the point (6, 2). Which equation represents the circle?
+    <ol>
+      <li>(x + 2)² + (y − 1)² = 25</li>
+      <li>(x − 2)² + (y + 1)² = 25</li>
+      <li>(x − 2)² + (y + 1)² = 5</li>
+      <li>(x + 2)² + (y − 1)² = 5</li>
+    </ol></div>
+
+  <div class="question"><span class="num">7.</span>What is the volume of a sphere with a radius of 3?
+    <ol><li>12π</li><li>27π</li><li>36π</li><li>108π</li></ol></div>
+
+  <div class="question"><span class="num">8.</span>Triangle ABC is similar to triangle DEF, with AB corresponding to DE and BC corresponding to EF. If AB = 6, DE = 9, and BC = 8, what is the length of EF? <span class="tag">Grid-in</span></div>
+
+  <div class="question"><span class="num">9.</span>A triangle has an area of 84 square units and a base of 14 units. What is the height of the triangle, in units?
+    <ol><li>6</li><li>12</li><li>14</li><li>84</li></ol></div>
+
+  <div class="question"><span class="num">10.</span>In a right triangle, one acute angle measures x°, and sin x° = 0.8. What is the value of cos(90° − x°)? <span class="tag">Grid-in</span></div>
+</section>
+
+<section id="answers">
+  <h2>Answer key and explanations</h2>
+
+  <details>
+    <summary>Show Test 1 answers</summary>
+    <ol>
+      <li><strong>13.</strong> The diagonal is the hypotenuse: √(12² + 5²) = √169 = 13.</li>
+      <li><strong>B.</strong> The sector is 120/360 = 1/3 of the circle: (1/3)(π)(6²) = 12π.</li>
+      <li><strong>C.</strong> Angle C = 180 − 50 − 65 = 65°. An exterior angle equals the sum of the two remote interior angles: 50 + 65 = 115°.</li>
+      <li><strong>15.</strong> The small triangle’s perimeter is 12, so the scale factor is 36/12 = 3. The longest side is 5 × 3 = 15.</li>
+      <li><strong>B.</strong> sin A = BC/AB, so BC = (3/5)(20) = 12.</li>
+      <li><strong>B.</strong> Complete the square: (x − 3)² + (y + 4)² = 9 + 16 = 25, so r = 5.</li>
+      <li><strong>C.</strong> V = πr²h = π(9)(8) = 72π.</li>
+      <li><strong>150.</strong> (5π/6)(180/π) = 150°.</li>
+      <li><strong>8.</strong> Midpoint = ((−2 + 4)/2, (3 + 11)/2) = (1, 7), so m + n = 8.</li>
+      <li><strong>B.</strong> A cube has 6 faces: 6s² = 150, so s² = 25 and s = 5. Volume = 5³ = 125.</li>
+    </ol>
+  </details>
+
+  <details>
+    <summary>Show Test 2 answers</summary>
+    <ol>
+      <li><strong>B.</strong> Base angles are equal: (180 − 40)/2 = 70°.</li>
+      <li><strong>25.</strong> Same-side interior angles are supplementary: (3x + 10) + (5x − 30) = 180, so 8x = 200 and x = 25.</li>
+      <li><strong>C.</strong> √(7² + 24²) = √625 = 25.</li>
+      <li><strong>10.</strong> Arc length = (72/360)(2πr) = (2πr)/5 = 4π, so r = 10.</li>
+      <li><strong>C.</strong> The hypotenuse is √(25 + 144) = 13, so cos θ = adjacent/hypotenuse = 12/13.</li>
+      <li><strong>B.</strong> The radius squared is (6 − 2)² + (2 − (−1))² = 16 + 9 = 25. With center (2, −1), the equation is (x − 2)² + (y + 1)² = 25.</li>
+      <li><strong>C.</strong> V = (4/3)πr³ = (4/3)π(27) = 36π.</li>
+      <li><strong>12.</strong> The scale factor is 9/6 = 1.5, so EF = 8 × 1.5 = 12.</li>
+      <li><strong>B.</strong> Area = (1/2)(base)(height), so 84 = (1/2)(14)h = 7h, giving h = 12.</li>
+      <li><strong>0.8 (or 4/5).</strong> Complementary angle identity: cos(90° − x°) = sin x° = 0.8.</li>
+    </ol>
+  </details>
+</section>
+
+<section>
+  <h2>Scoring guide</h2>
+  <div class="scoring">
+    <p>Count your correct answers for each test. Rough benchmarks: 9–10 is strong, 7–8 is solid with room to polish, and 6 or fewer means you should review the topics you missed. Circles, similar triangles, and trig ratios are the most common trouble spots.</p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer>SAT Geometry &amp; Trigonometry Practice Tests</footer>
+
+<script>
+  // Open all answer sections when printing so the key is included.
+  window.addEventListener('beforeprint', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+  });
+</script>
+</body>
+</html>
